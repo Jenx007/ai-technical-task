@@ -1,0 +1,405 @@
+{
+  "_readme": "Truncated sample from a successful pipeline run. Regenerate with: python main.py (updates this file automatically).",
+  "summary": {
+    "total_ingested": 39,
+    "agent_processed": 38,
+    "agent_errors": 1,
+    "cms_pushed": 38,
+    "cms_failed": 0
+  },
+  "processed_records": [
+    {
+      "record_id": "L001",
+      "source": "linkedin_lead",
+      "name": "Rebecca Hart",
+      "contact_info": {
+        "email": "",
+        "phone": "",
+        "linkedin": ""
+      },
+      "classification": {
+        "category": "WARM",
+        "confidence": "medium",
+        "reason": "Recent activity and connection context suggest interest in clinic automation and AI solutions, but no explicit engagement or conversion signal"
+      },
+      "action": {
+        "action": "send_linkedin_message",
+        "channel": "linkedin",
+        "urgency": "within_24h",
+        "reasoning": "Send a LinkedIn message to continue engaging with the lead and build on the existing connection context, given the lead's interest in clinic automation and AI solutions."
+      },
+      "generated_message": "Rebecca, I noticed you liked our recent post on AI receptionists for medical clinics, and I think they could be a great fit for the Northgate Family Clinic. As a Practice Manager, you know the importance of streamlining operations, and I'd love to discuss how our solutions can help you achieve that. Would you be available for a quick call next week to explore further?",
+      "agent_reasoning": {
+        "priority_input": "medium",
+        "context_used": "Practice Manager at Northgate Family Clinic | Industry: Healthcare | Location: Austin TX | Headline: Practice Manager helping small clinics run smoother ops | Recent activity: Liked a post about AI receptionists for medical clinics | Connection context: Sent a connection request after webinar on clinic automation",
+        "classification_result": "WARM",
+        "classification_reason": "Recent activity and connection context suggest interest in clinic automation and AI solutions, but no explicit engagement or conversion signal",
+        "action_chosen": "send_linkedin_message",
+        "channel_chosen": "linkedin",
+        "urgency": "within_24h",
+        "action_reasoning": "Send a LinkedIn message to continue engaging with the lead and build on the existing connection context, given the lead's interest in clinic automation and AI solutions."
+      }
+    },
+    {
+      "record_id": "L002",
+      "source": "linkedin_lead",
+      "name": "Marcus Feldman",
+      "contact_info": {
+        "email": "",
+        "phone": "",
+        "linkedin": ""
+      },
+      "classification": {
+        "category": "HOT",
+        "confidence": "high",
+        "reason": "High priority signal and recent activity of commenting on a post asking for recommendations indicate strong interest in a solution."
+      },
+      "action": {
+        "action": "send_linkedin_message",
+        "channel": "linkedin",
+        "urgency": "immediate",
+        "reasoning": "The lead has shown strong interest in a solution through recent activity on LinkedIn, making a direct message the best next step to engage with them."
+      },
+      "generated_message": "Hi Marcus, I came across your comment on the GHL recommendations post and was impressed with Feldman Dental Group's growth to 3 locations in Denver. As an owner-dentist, I'm sure you're always looking for ways to streamline your operations and reduce administrative overhead. Would love to schedule a quick call to discuss how our solutions can support your business, is tomorrow or Wednesday morning convenient for you?",
+      "agent_reasoning": {
+        "priority_input": "high",
+        "context_used": "Owner at Feldman Dental Group | Industry: Dental | Location: Denver CO | Headline: Owner-dentist, 3 locations, always looking to cut admin overhead | Recent activity: Commented on a post asking for GHL recommendations | Connection context: No note, cold profile visit",
+        "classification_result": "HOT",
+        "classification_reason": "High priority signal and recent activity of commenting on a post asking for recommendations indicate strong interest in a solution.",
+        "action_chosen": "send_linkedin_message",
+        "channel_chosen": "linkedin",
+        "urgency": "immediate",
+        "action_reasoning": "The lead has shown strong interest in a solution through recent activity on LinkedIn, making a direct message the best next step to engage with them."
+      }
+    },
+    {
+      "record_id": "L003",
+      "source": "linkedin_lead",
+      "name": "Priya Nair",
+      "contact_info": {
+        "email": "",
+        "phone": "",
+        "linkedin": ""
+      },
+      "classification": {
+        "category": "WARM",
+        "confidence": "high",
+        "reason": "Mutual connection and recent activity on a relevant topic indicate a strong interest in the industry and potential engagement."
+      },
+      "action": {
+        "action": "send_linkedin_message",
+        "channel": "linkedin",
+        "urgency": "immediate",
+        "reasoning": "Given the warm classification and lack of available contact information, sending a LinkedIn message is the most suitable next action to initiate engagement."
+      },
+      "generated_message": "Hi Priya, \n\nLoved seeing your recent post about patient no-show rates - it really highlights the challenge that ops teams like yours at Sunrise Physiotherapy face in managing clinic efficiency. As someone who's worked in the industry, I'd love to discuss some potential strategies to help optimize patient flow and reduce no-shows. Would you be open to a quick call to explore some ideas?",
+      "agent_reasoning": {
+        "priority_input": "high",
+        "context_used": "Director of Operations at Sunrise Physiotherapy | Industry: Healthcare | Location: Toronto ON | Headline: Ops leader scaling physio clinics across Ontario | Recent activity: Shared an article about patient no-show rates | Connection context: Mutual connection: former colleague",
+        "classification_result": "WARM",
+        "classification_reason": "Mutual connection and recent activity on a relevant topic indicate a strong interest in the industry and potential engagement.",
+        "action_chosen": "send_linkedin_message",
+        "channel_chosen": "linkedin",
+        "urgency": "immediate",
+        "action_reasoning": "Given the warm classification and lack of available contact information, sending a LinkedIn message is the most suitable next action to initiate engagement."
+      }
+    },
+    {
+      "record_id": "L004",
+      "source": "linkedin_lead",
+      "name": "James O'Connell",
+      "contact_info": {
+        "email": "",
+        "phone": "",
+        "linkedin": ""
+      },
+      "classification": {
+        "category": "HOT",
+        "confidence": "high",
+        "reason": "High priority signal and recent activity about struggling with lead follow-up speed indicate a high level of engagement and potential interest in the service."
+      },
+      "action": {
+        "action": "send_linkedin_message",
+        "channel": "linkedin",
+        "urgency": "immediate",
+        "reasoning": "Send a LinkedIn message as the lead is already active on the platform and it's the most direct way to engage with them given the available channels."
+      },
+      "generated_message": "Hi James, I came across your post about struggling with lead follow-up speed and couldn't help but think that our platform could help alleviate some of that pressure. As the founder of O'Connell Med Sp, you understand the importance of staying on top of inquiries to drive growth - I'd love to discuss how our solution can support you in this area. Would you be open to a quick 15-minute call to explore further?",
+      "agent_reasoning": {
+        "priority_input": "high",
+        "context_used": "Founder at O'Connell Med Sp | Industry: Medspa | Location: Miami FL | Headline: Founder, medspa entrepreneur, ex-nurse | Recent activity: Posted about struggling with lead follow-up speed | Connection context: Cold outreach, no prior interaction",
+        "classification_result": "HOT",
+        "classification_reason": "High priority signal and recent activity about struggling with lead follow-up speed indicate a high level of engagement and potential interest in the service.",
+        "action_chosen": "send_linkedin_message",
+        "channel_chosen": "linkedin",
+        "urgency": "immediate",
+        "action_reasoning": "Send a LinkedIn message as the lead is already active on the platform and it's the most direct way to engage with them given the available channels."
+      }
+    },
+    {
+      "record_id": "L005",
+      "source": "linkedin_lead",
+      "name": "Angela Torres",
+      "contact_info": {
+        "email": "",
+        "phone": "",
+        "linkedin": ""
+      },
+      "classification": {
+        "category": "HOT",
+        "confidence": "high",
+        "reason": "High priority signal, recent activity, and specific industry interest indicate a strong lead"
+      },
+      "action": {
+        "action": "send_linkedin_message",
+        "channel": "linkedin",
+        "urgency": "immediate",
+        "reasoning": "Send a LinkedIn message to engage with the lead as the primary contact method is unavailable and the lead is classified as HOT."
+      },
+      "generated_message": "Hi Angela, \n\nI came across your attendance at the recent HubSpot webinar and appreciated the opportunity to see you're actively exploring innovative marketing strategies for ClearPath Urgent Care. As VP Marketing, I'm sure you understand the importance of efficient patient engagement and streamlined operations in a multi-location urgent care setting. Would love to discuss how our solution can help you scale your brand - can I schedule a quick call to explore further?",
+      "agent_reasoning": {
+        "priority_input": "high",
+        "context_used": "VP Marketing at ClearPath Urgent Care | Industry: Healthcare | Location: Phoenix AZ | Headline: VP Marketing scaling multi-location urgent care brand | Recent activity: Attended a HubSpot webinar last week | Connection context: Requested a demo via website form",
+        "classification_result": "HOT",
+        "classification_reason": "High priority signal, recent activity, and specific industry interest indicate a strong lead",
+        "action_chosen": "send_linkedin_message",
+        "channel_chosen": "linkedin",
+        "urgency": "immediate",
+        "action_reasoning": "Send a LinkedIn message to engage with the lead as the primary contact method is unavailable and the lead is classified as HOT."
+      }
+    },
+    {
+      "record_id": "L006",
+      "source": "linkedin_lead",
+      "name": "David Kim",
+      "contact_info": {
+        "email": "",
+        "phone": "",
+        "linkedin": ""
+      },
+      "classification": {
+        "category": "WARM",
+        "confidence": "high",
+        "reason": "David Kim recently engaged with a competitor's content, indicating interest in the industry and potential need for similar solutions"
+      },
+      "action": {
+        "action": "send_linkedin_message",
+        "channel": "linkedin",
+        "urgency": "within_24h",
+        "reasoning": "Send a LinkedIn message to engage with David Kim's interest in the industry and potential need for similar solutions, given his recent engagement with a competitor's content."
+      },
+      "generated_message": "Hi David, \n\nI came across your profile as the CEO of the Kim Chiropractic Network and noticed your interest in the recent AI voice agent case study - I'd love to explore how our solutions can help streamline operations at your 6-clinic network. Our team has expertise in helping businesses like yours maximize efficiency and patient engagement. Would you be open to a quick call next week to discuss further?",
+      "agent_reasoning": {
+        "priority_input": "high",
+        "context_used": "CEO at Kim Chiropractic Network | Industry: Chiropractic | Location: Seattle WA | Headline: CEO running a 6-clinic chiropractic network | Recent activity: Liked competitor's AI voice agent case study | Connection context: No note, LinkedIn Sales Navigator saved search",
+        "classification_result": "WARM",
+        "classification_reason": "David Kim recently engaged with a competitor's content, indicating interest in the industry and potential need for similar solutions",
+        "action_chosen": "send_linkedin_message",
+        "channel_chosen": "linkedin",
+        "urgency": "within_24h",
+        "action_reasoning": "Send a LinkedIn message to engage with David Kim's interest in the industry and potential need for similar solutions, given his recent engagement with a competitor's content."
+      }
+    },
+    {
+      "record_id": "L007",
+      "source": "linkedin_lead",
+      "name": "Laura Bianchi",
+      "contact_info": {
+        "email": "",
+        "phone": "",
+        "linkedin": ""
+      },
+      "classification": {
+        "category": "WARM",
+        "confidence": "high",
+        "reason": "Recent activity and warm intro from existing client indicate a strong connection and potential interest in the product"
+      },
+      "action": {
+        "action": "send_linkedin_message",
+        "channel": "linkedin",
+        "urgency": "immediate",
+        "reasoning": "Given the warm classification and lack of available contact channels, sending a LinkedIn message is the most direct and immediate way to engage with the lead."
+      },
+      "generated_message": "Hi Laura, \n\nI heard from [existing client's name] that you're doing a fantastic job managing the day-to-day operations at Bianchi Orthodontics in Newark, NJ. I came across your question about missed call recovery tools and wanted to see if we could schedule a quick call to explore some options that might help your practice stay connected with patients. Would you be available for a 15-minute call next week to discuss further?",
+      "agent_reasoning": {
+        "priority_input": "medium",
+        "context_used": "Office Manager at Bianchi Orthodontics | Industry: Dental | Location: Newark NJ | Headline: Office manager, small ortho practice, solo admin | Recent activity: Commented asking about missed call recovery tools | Connection context: Warm intro from existing client",
+        "classification_result": "WARM",
+        "classification_reason": "Recent activity and warm intro from existing client indicate a strong connection and potential interest in the product",
+        "action_chosen": "send_linkedin_message",
+        "channel_chosen": "linkedin",
+        "urgency": "immediate",
+        "action_reasoning": "Given the warm classification and lack of available contact channels, sending a LinkedIn message is the most direct and immediate way to engage with the lead."
+      }
+    },
+    {
+      "record_id": "L008",
+      "source": "linkedin_lead",
+      "name": "Samuel Okafor",
+      "contact_info": {
+        "email": "",
+        "phone": "",
+        "linkedin": ""
+      },
+      "classification": {
+        "category": "WARM",
+        "confidence": "high",
+        "reason": "The lead has a high priority signal and has shown interest in the industry by sharing a post about patient scheduling pain points."
+      },
+      "action": {
+        "action": "send_linkedin_message",
+        "channel": "linkedin",
+        "urgency": "within_24h",
+        "reasoning": "Send a LinkedIn message to engage with the lead and maintain momentum, given their high priority signal and interest in the industry."
+      },
+      "generated_message": "Samuel, as a fellow healthcare professional and practice owner at Okafor Eye Care in Houston, I noticed our paths crossed on LinkedIn recently. Your recent post about patient scheduling pain points resonated with me, and I'd love to explore how our technology can help streamline that process for you. Would you be open to a quick call next week to discuss some potential solutions?",
+      "agent_reasoning": {
+        "priority_input": "high",
+        "context_used": "Practice Owner at Okafor Eye Care | Industry: Healthcare | Location: Houston TX | Headline: Optometrist and practice owner, tech-curious | Recent activity: Shared a post about patient scheduling pain points | Connection context: Cold profile visit, viewed our page twice",
+        "classification_result": "WARM",
+        "classification_reason": "The lead has a high priority signal and has shown interest in the industry by sharing a post about patient scheduling pain points.",
+        "action_chosen": "send_linkedin_message",
+        "channel_chosen": "linkedin",
+        "urgency": "within_24h",
+        "action_reasoning": "Send a LinkedIn message to engage with the lead and maintain momentum, given their high priority signal and interest in the industry."
+      }
+    },
+    {
+      "record_id": "L009",
+      "source": "linkedin_lead",
+      "name": "Emily Zhang",
+      "contact_info": {
+        "email": "",
+        "phone": "",
+        "linkedin": ""
+      },
+      "classification": {
+        "category": "HOT",
+        "confidence": "high",
+        "reason": "Emily Zhang recently posted about hiring more front-desk staff due to high call volume, indicating a pressing need for services and a potential urgency to make a decision."
+      },
+      "action": {
+        "action": "flag_for_review",
+        "channel": "internal",
+        "urgency": "immediate",
+        "reasoning": "The lead is classified as HOT with a high confidence level, but no contact information is available, making it necessary to flag for review to determine the next course of action."
+      },
+      "generated_message": "Hi Emily, I came across your recent post about hiring more front-desk staff at Vitality Wellness Group and thought our solutions might be a great fit to help manage the increased call volume. As a Clinical Director overseeing 4 wellness centers, I'm sure you're always looking for ways to optimize operations. Would you like to schedule a quick call to discuss how our services can support your team's growth?",
+      "agent_reasoning": {
+        "priority_input": "high",
+        "context_used": "Clinical Director at Vitality Wellness Group | Industry: Wellness | Location: San Diego CA | Headline: Clinical director overseeing 4 wellness centers | Recent activity: Posted about hiring more front-desk staff due to call volume | Connection context: Requested pricing info via LinkedIn message",
+        "classification_result": "HOT",
+        "classification_reason": "Emily Zhang recently posted about hiring more front-desk staff due to high call volume, indicating a pressing need for services and a potential urgency to make a decision.",
+        "action_chosen": "flag_for_review",
+        "channel_chosen": "internal",
+        "urgency": "immediate",
+        "action_reasoning": "The lead is classified as HOT with a high confidence level, but no contact information is available, making it necessary to flag for review to determine the next course of action."
+      }
+    },
+    {
+      "record_id": "L010",
+      "source": "linkedin_lead",
+      "name": "Robert Hayes",
+      "contact_info": {
+        "email": "",
+        "phone": "",
+        "linkedin": ""
+      },
+      "classification": {
+        "category": "HOT",
+        "confidence": "high",
+        "reason": "High priority signal and 15 years of experience in the industry indicate a highly engaged and qualified lead."
+      },
+      "action": {
+        "action": "send_linkedin_message",
+        "channel": "linkedin",
+        "urgency": "immediate",
+        "reasoning": "Send a LinkedIn message to engage with the lead as they are already on the platform and have a high level of industry experience."
+      },
+      "generated_message": "Robert, it's great to reconnect with you after meeting at the trade show. As the owner-operator of Hayes Family Dentistry in Nashville, I'm sure you understand the importance of staying ahead of the curve in dentistry. Would you be available for a quick call to discuss the latest advancements and how they can benefit your practice?",
+      "agent_reasoning": {
+        "priority_input": "high",
+        "context_used": "Owner at Hayes Family Dentistry | Industry: Dental | Location: Nashville TN | Headline: Family dentist, owner-operator, 15 years in practice | Recent activity: No recent activity | Connection context: No note, imported from trade show list",
+        "classification_result": "HOT",
+        "classification_reason": "High priority signal and 15 years of experience in the industry indicate a highly engaged and qualified lead.",
+        "action_chosen": "send_linkedin_message",
+        "channel_chosen": "linkedin",
+        "urgency": "immediate",
+        "action_reasoning": "Send a LinkedIn message to engage with the lead as they are already on the platform and have a high level of industry experience."
+      }
+    },
+    {
+      "record_id": "L011",
+      "source": "linkedin_lead",
+      "name": "Nina Patel",
+      "contact_info": {
+        "email": "",
+        "phone": "",
+        "linkedin": ""
+      },
+      "classification": {
+        "category": "WARM",
+        "confidence": "medium",
+        "reason": "Nina Patel recently engaged with AI-driven booking conversion content, indicating interest in industry trends and potential need for growth solutions."
+      },
+      "action": {
+        "action": "send_linkedin_message",
+        "channel": "linkedin",
+        "urgency": "within_24h",
+        "reasoning": "Send a LinkedIn message to engage with Nina Patel's interest in industry trends and potential need for growth solutions, given her recent engagement with relevant content."
+      },
+      "generated_message": "Hi Nina, I came across your post about AI-driven booking conversion and was impressed by your interest in leveraging technology to drive growth at MedSpa Collective. As someone who's passionate about innovation, I think you'd appreciate our latest advancements in AI-powered patient acquisition strategies. Would you be open to a quick 15-minute call to explore how we can help you optimize your growth?",
+      "agent_reasoning": {
+        "priority_input": "medium",
+        "context_used": "Growth Manager at MedSpa Collective | Industry: Medspa | Location: Los Angeles CA | Headline: Growth manager for a multi-brand medspa collective | Recent activity: Liked a post about AI-driven booking conversion | Connection context: Connected after LinkedIn ad campaign click",
+        "classification_result": "WARM",
+        "classification_reason": "Nina Patel recently engaged with AI-driven booking conversion content, indicating interest in industry trends and potential need for growth solutions.",
+        "action_chosen": "send_linkedin_message",
+        "channel_chosen": "linkedin",
+        "urgency": "within_24h",
+        "action_reasoning": "Send a LinkedIn message to engage with Nina Patel's interest in industry trends and potential need for growth solutions, given her recent engagement with relevant content."
+      }
+    },
+    {
+      "record_id": "L012",
+      "source": "linkedin_lead",
+      "name": "Tom Whitfield",
+      "contact_info": {
+        "email": "",
+        "phone": "",
+        "linkedin": ""
+      },
+      "classification": {
+        "category": "WARM",
+        "confidence": "high",
+        "reason": "Recent activity on a post about after-hours call handling indicates engagement and interest in the industry, despite being a cold outreach connection."
+      },
+      "action": {
+        "action": "send_linkedin_message",
+        "channel": "linkedin",
+        "urgency": "immediate",
+        "reasoning": "Sending a LinkedIn message is the most suitable action given the contact's current unavailability and warm classification, allowing for a timely and relevant follow-up on their expressed interest."
+      },
+      "generated_message": "Hi Tom, \n\nI came across your comment on after-hours call handling and was impressed by your insight as the Founder & CEO of Whitfield Urgent Care. As an ER physician turned entrepreneur, your unique perspective must be invaluable in navigating the complexities of urgent care operations in Charlotte, NC. Would you be open to a quick call to discuss your approach to optimizing after-hours patient care?",
+      "agent_reasoning": {
+        "priority_input": "high",
+        "context_used": "Founder & CEO at Whitfield Urgent Care | Industry: Healthcare | Location: Charlotte NC | Headline: Founder, ex-ER physician, building urgent care chain | Recent activity: Commented on a post about after-hours call handling | Connection context: Cold outreach, no interaction history",
+        "classification_result": "WARM",
+        "classification_reason": "Recent activity on a post about after-hours call handling indicates engagement and interest in the industry, despite being a cold outreach connection.",
+        "action_chosen": "send_linkedin_message",
+        "channel_chosen": "linkedin",
+        "urgency": "immediate",
+        "action_reasoning": "Sending a LinkedIn message is the most suitable action given the contact's current unavailability and warm classification, allowing for a timely and relevant follow-up on their expressed interest."
+      }
+    }
+  ],
+  "total_processed_in_full_run": 38,
+  "errors": [
+    {
+      "record_id": "BAD-RECORD-001",
+      "source": "unknown_source",
+      "name": "",
+      "error": "Validation failed: [\"unknown source: 'unknown_source'\", 'missing name', 'context is None', \"invalid priority_signal: 'invalid'\"]"
+    }
+  ]
+}
