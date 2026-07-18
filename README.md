@@ -104,15 +104,30 @@ Reasoning is stored in `agent_reasoning` on each processed record.
 
 ### Stage 3 — Deliver
 
-`src/deliver/push.py` POSTs a versioned JSON payload (`schema_version`, `ai_output`, `agent_reasoning`, `delivered_at`) to `WEBHOOK_URL`, with retry on timeout/5xx.
+`src/deliver/push.py` POSTs a versioned JSON payload (`schema_version`, `ai_output`, `agent_reasoning`, `delivered_at`) to `WEBHOOK_URL`, with retry on timeout, 5xx, and **429 rate limits**, plus a short delay between batch posts.
+
+If Stage 3 fails but `output/processed_records.json` exists, re-deliver without re-running the agent:
+
+```bash
+python repush.py
+```
 
 ---
 
 ## Error handling & observability
 
+| Layer | What can fail | How the pipeline handles it |
+|-------|----------------|-----------------------------|
+| **Ingest (FHIR)** | Timeout / HTTP error | One automatic retry, then skip entry and continue |
+| **Ingest (FHIR)** | Malformed Patient (no name) | Logged warning, entry skipped — demo in logs |
+| **Agent loop** | Invalid record (`BAD-RECORD-001`) | `validate()` rejects before LLM; listed in `errors`, run continues |
+| **Agent loop** | Groq rate limit / timeout | One automatic retry with backoff |
+| **Agent loop** | Unrecoverable LLM error | Caught per record, logged, added to `errors`, run continues |
+| **Deliver (CMS)** | webhook.site 429 / 5xx / timeout | Up to 3 attempts with backoff; throttle between records |
+| **Deliver (CMS)** | Missing `WEBHOOK_URL` | Stage 3 skipped; output file still saved |
+
 - Invalid upstream record (`BAD-RECORD-001`) is rejected by validation and listed under `errors` without stopping the run.
 - Malformed FHIR Patient (missing name) is demonstrated in logs during ingest.
-- Retries: FHIR HTTP timeout, Groq rate limit/timeout, CMS push failures.
 - Console + `pipeline.log` show classify/decide/generate steps per record.
 
 ---

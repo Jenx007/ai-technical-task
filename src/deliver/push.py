@@ -2,7 +2,7 @@
 Stage 3 — Deliver processed records to the mock CMS (webhook.site).
 
 Sends a structured JSON payload for each record.
-Retries once on timeout or 5xx error.
+Retries on timeout, 5xx, and 429 rate-limit responses.
 """
 import logging
 import os
@@ -13,9 +13,11 @@ import requests
 
 logger = logging.getLogger(__name__)
 
-SCHEMA_VERSION = "1.0"
-MAX_RETRIES    = 2
-RETRY_DELAY    = 4  # seconds
+SCHEMA_VERSION    = "1.0"
+MAX_RETRIES       = 3
+RETRY_DELAY       = 4    # seconds — server errors / timeouts
+RATE_LIMIT_DELAY  = 10   # seconds — webhook.site 429 backoff
+BATCH_DELAY       = float(os.getenv("CMS_PUSH_DELAY", "1.5"))
 
 
 def _webhook_url() -> str:
@@ -49,6 +51,14 @@ def _build_payload(processed: dict) -> dict:
     }
 
 
+def _retry_wait(resp: requests.Response, default: int) -> int:
+    """Use Retry-After header when present; otherwise fall back to default."""
+    raw = resp.headers.get("Retry-After", "").strip()
+    if raw.isdigit():
+        return max(int(raw), 1)
+    return default
+
+
 def push_to_cms(processed: dict) -> bool:
     """
     Push one processed record to webhook.site.
@@ -72,21 +82,35 @@ def push_to_cms(processed: dict) -> bool:
             if resp.status_code == 200:
                 logger.info("  CMS push OK: %s", processed["record_id"][:8])
                 return True
-            elif resp.status_code >= 500 and attempt < MAX_RETRIES:
-                logger.warning("  CMS server error %d — retrying %d/%d",
-                               resp.status_code, attempt + 1, MAX_RETRIES)
+            if resp.status_code == 429 and attempt < MAX_RETRIES:
+                wait = _retry_wait(resp, RATE_LIMIT_DELAY)
+                logger.warning(
+                    "  CMS rate limited (429) — waiting %ds before retry %d/%d",
+                    wait, attempt + 1, MAX_RETRIES,
+                )
+                time.sleep(wait)
+                continue
+            if resp.status_code >= 500 and attempt < MAX_RETRIES:
+                logger.warning(
+                    "  CMS server error %d — retrying %d/%d",
+                    resp.status_code, attempt + 1, MAX_RETRIES,
+                )
                 time.sleep(RETRY_DELAY)
-            else:
-                logger.error("  CMS push failed: HTTP %d for %s",
-                             resp.status_code, processed["record_id"][:8])
-                return False
+                continue
+
+            logger.error(
+                "  CMS push failed: HTTP %d for %s",
+                resp.status_code, processed["record_id"][:8],
+            )
+            return False
 
         except requests.exceptions.Timeout:
             if attempt < MAX_RETRIES:
                 logger.warning("  CMS push timeout — retrying %d/%d", attempt + 1, MAX_RETRIES)
                 time.sleep(RETRY_DELAY)
             else:
-                logger.error("  CMS push timed out twice for %s", processed["record_id"][:8])
+                logger.error("  CMS push timed out after %d attempts for %s",
+                             MAX_RETRIES, processed["record_id"][:8])
                 return False
         except Exception as exc:
             logger.error("  CMS push error for %s: %s", processed["record_id"][:8], exc)
@@ -98,9 +122,12 @@ def push_to_cms(processed: dict) -> bool:
 def push_batch(processed_records: list[dict]) -> tuple[int, int]:
     """Push a list of records. Returns (success_count, failure_count)."""
     success = failure = 0
-    for record in processed_records:
+    total = len(processed_records)
+    for index, record in enumerate(processed_records):
         if push_to_cms(record):
             success += 1
         else:
             failure += 1
+        if index < total - 1:
+            time.sleep(BATCH_DELAY)
     return success, failure
