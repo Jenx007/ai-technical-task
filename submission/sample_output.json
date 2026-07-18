@@ -1,11 +1,11 @@
 {
   "_readme": "Truncated sample from a successful pipeline run. Regenerate with: python main.py (updates this file automatically).",
   "summary": {
-    "total_ingested": 39,
-    "agent_processed": 38,
+    "total_ingested": 25,
+    "agent_processed": 24,
     "agent_errors": 1,
-    "cms_pushed": 38,
-    "cms_failed": 0
+    "cms_pushed": 8,
+    "cms_failed": 16
   },
   "processed_records": [
     {
@@ -20,24 +20,24 @@
       "classification": {
         "category": "WARM",
         "confidence": "medium",
-        "reason": "Recent activity and connection context suggest interest in clinic automation and AI solutions, but no explicit engagement or conversion signal"
+        "reason": "Rebecca Hart recently engaged with content related to AI receptionists for medical clinics, indicating interest in industry trends and potential solutions."
       },
       "action": {
         "action": "send_linkedin_message",
         "channel": "linkedin",
         "urgency": "within_24h",
-        "reasoning": "Send a LinkedIn message to continue engaging with the lead and build on the existing connection context, given the lead's interest in clinic automation and AI solutions."
+        "reasoning": "Sending a LinkedIn message is the most suitable action given the lead's classification as WARM and the lack of available contact information, allowing for a timely and relevant follow-up on their interest in AI receptionists for medical clinics."
       },
-      "generated_message": "Rebecca, I noticed you liked our recent post on AI receptionists for medical clinics, and I think they could be a great fit for the Northgate Family Clinic. As a Practice Manager, you know the importance of streamlining operations, and I'd love to discuss how our solutions can help you achieve that. Would you be available for a quick call next week to explore further?",
+      "generated_message": "Hi Rebecca, hope you're doing well! I noticed you liked our recent post about AI receptionists for medical clinics, which got me thinking about how Northgate Family Clinic might benefit from leveraging technology to streamline operations. Would you be open to discussing potential automation solutions for your team at Northgate Family Clinic?",
       "agent_reasoning": {
         "priority_input": "medium",
         "context_used": "Practice Manager at Northgate Family Clinic | Industry: Healthcare | Location: Austin TX | Headline: Practice Manager helping small clinics run smoother ops | Recent activity: Liked a post about AI receptionists for medical clinics | Connection context: Sent a connection request after webinar on clinic automation",
         "classification_result": "WARM",
-        "classification_reason": "Recent activity and connection context suggest interest in clinic automation and AI solutions, but no explicit engagement or conversion signal",
+        "classification_reason": "Rebecca Hart recently engaged with content related to AI receptionists for medical clinics, indicating interest in industry trends and potential solutions.",
         "action_chosen": "send_linkedin_message",
         "channel_chosen": "linkedin",
         "urgency": "within_24h",
-        "action_reasoning": "Send a LinkedIn message to continue engaging with the lead and build on the existing connection context, given the lead's interest in clinic automation and AI solutions."
+        "action_reasoning": "Sending a LinkedIn message is the most suitable action given the lead's classification as WARM and the lack of available contact information, allowing for a timely and relevant follow-up on their interest in AI receptionists for medical clinics."
       }
     },
     {
@@ -52,24 +52,24 @@
       "classification": {
         "category": "HOT",
         "confidence": "high",
-        "reason": "High priority signal and recent activity of commenting on a post asking for recommendations indicate strong interest in a solution."
+        "reason": "High priority signal and recent activity of commenting on a post indicates strong interest in the product."
       },
       "action": {
         "action": "send_linkedin_message",
         "channel": "linkedin",
         "urgency": "immediate",
-        "reasoning": "The lead has shown strong interest in a solution through recent activity on LinkedIn, making a direct message the best next step to engage with them."
+        "reasoning": "The lead has shown strong interest in the product through recent activity, and sending a LinkedIn message is the most direct way to engage with them given the available channels."
       },
-      "generated_message": "Hi Marcus, I came across your comment on the GHL recommendations post and was impressed with Feldman Dental Group's growth to 3 locations in Denver. As an owner-dentist, I'm sure you're always looking for ways to streamline your operations and reduce administrative overhead. Would love to schedule a quick call to discuss how our solutions can support your business, is tomorrow or Wednesday morning convenient for you?",
+      "generated_message": "Hi Marcus, \n\nAs the owner-dentist at Feldman Dental Group, I noticed your recent comment on a post asking for recommendations on streamlining administrative tasks - I'd love to explore how our solution could help your team at 3 locations in Denver CO. I'd appreciate the chance to discuss this further and see if we can help cut overhead. Would you be open to a quick call next week to chat more about this?",
       "agent_reasoning": {
         "priority_input": "high",
         "context_used": "Owner at Feldman Dental Group | Industry: Dental | Location: Denver CO | Headline: Owner-dentist, 3 locations, always looking to cut admin overhead | Recent activity: Commented on a post asking for GHL recommendations | Connection context: No note, cold profile visit",
         "classification_result": "HOT",
-        "classification_reason": "High priority signal and recent activity of commenting on a post asking for recommendations indicate strong interest in a solution.",
+        "classification_reason": "High priority signal and recent activity of commenting on a post indicates strong interest in the product.",
         "action_chosen": "send_linkedin_message",
         "channel_chosen": "linkedin",
         "urgency": "immediate",
-        "action_reasoning": "The lead has shown strong interest in a solution through recent activity on LinkedIn, making a direct message the best next step to engage with them."
+        "action_reasoning": "The lead has shown strong interest in the product through recent activity, and sending a LinkedIn message is the most direct way to engage with them given the available channels."
       }
     },
     {
@@ -82,26 +82,26 @@
         "linkedin": ""
       },
       "classification": {
-        "category": "WARM",
+        "category": "HOT",
         "confidence": "high",
-        "reason": "Mutual connection and recent activity on a relevant topic indicate a strong interest in the industry and potential engagement."
+        "reason": "High priority signal and recent relevant activity indicate strong interest in the industry and potential for immediate engagement"
       },
       "action": {
         "action": "send_linkedin_message",
         "channel": "linkedin",
         "urgency": "immediate",
-        "reasoning": "Given the warm classification and lack of available contact information, sending a LinkedIn message is the most suitable next action to initiate engagement."
+        "reasoning": "The lead has a high classification confidence and is not available via other channels, making a LinkedIn message the most suitable option for immediate engagement."
       },
-      "generated_message": "Hi Priya, \n\nLoved seeing your recent post about patient no-show rates - it really highlights the challenge that ops teams like yours at Sunrise Physiotherapy face in managing clinic efficiency. As someone who's worked in the industry, I'd love to discuss some potential strategies to help optimize patient flow and reduce no-shows. Would you be open to a quick call to explore some ideas?",
+      "generated_message": "Hi Priya, \n\nI came across the article you shared about patient no-show rates and was intrigued by the insights. As the Director of Operations at Sunrise Physiotherapy, I know how challenging it can be to optimize clinic efficiency, especially when scaling across Ontario. Would love to discuss strategies for reducing no-shows and driving patient engagement - would you be open to a quick call to explore further?",
       "agent_reasoning": {
         "priority_input": "high",
         "context_used": "Director of Operations at Sunrise Physiotherapy | Industry: Healthcare | Location: Toronto ON | Headline: Ops leader scaling physio clinics across Ontario | Recent activity: Shared an article about patient no-show rates | Connection context: Mutual connection: former colleague",
-        "classification_result": "WARM",
-        "classification_reason": "Mutual connection and recent activity on a relevant topic indicate a strong interest in the industry and potential engagement.",
+        "classification_result": "HOT",
+        "classification_reason": "High priority signal and recent relevant activity indicate strong interest in the industry and potential for immediate engagement",
         "action_chosen": "send_linkedin_message",
         "channel_chosen": "linkedin",
         "urgency": "immediate",
-        "action_reasoning": "Given the warm classification and lack of available contact information, sending a LinkedIn message is the most suitable next action to initiate engagement."
+        "action_reasoning": "The lead has a high classification confidence and is not available via other channels, making a LinkedIn message the most suitable option for immediate engagement."
       }
     },
     {
@@ -116,24 +116,24 @@
       "classification": {
         "category": "HOT",
         "confidence": "high",
-        "reason": "High priority signal and recent activity about struggling with lead follow-up speed indicate a high level of engagement and potential interest in the service."
+        "reason": "High priority signal and recent activity indicate a high level of engagement and interest in lead follow-up speed"
       },
       "action": {
         "action": "send_linkedin_message",
         "channel": "linkedin",
         "urgency": "immediate",
-        "reasoning": "Send a LinkedIn message as the lead is already active on the platform and it's the most direct way to engage with them given the available channels."
+        "reasoning": "Send a LinkedIn message as the lead is classified as HOT and has recent activity, and LinkedIn is the only available channel for communication."
       },
-      "generated_message": "Hi James, I came across your post about struggling with lead follow-up speed and couldn't help but think that our platform could help alleviate some of that pressure. As the founder of O'Connell Med Sp, you understand the importance of staying on top of inquiries to drive growth - I'd love to discuss how our solution can support you in this area. Would you be open to a quick 15-minute call to explore further?",
+      "generated_message": "Hi James, \n\nAs a fellow entrepreneur in the medspa industry, I saw your recent post about struggling with lead follow-up speed and I couldn't help but think of how our team at [Your Company] has streamlined our own lead nurturing process. As the founder of O'Connell Med Sp, I'd love to discuss some potential solutions with you and see if there's a way we can help. Would you be open to a quick call next week to explore some ideas?",
       "agent_reasoning": {
         "priority_input": "high",
         "context_used": "Founder at O'Connell Med Sp | Industry: Medspa | Location: Miami FL | Headline: Founder, medspa entrepreneur, ex-nurse | Recent activity: Posted about struggling with lead follow-up speed | Connection context: Cold outreach, no prior interaction",
         "classification_result": "HOT",
-        "classification_reason": "High priority signal and recent activity about struggling with lead follow-up speed indicate a high level of engagement and potential interest in the service.",
+        "classification_reason": "High priority signal and recent activity indicate a high level of engagement and interest in lead follow-up speed",
         "action_chosen": "send_linkedin_message",
         "channel_chosen": "linkedin",
         "urgency": "immediate",
-        "action_reasoning": "Send a LinkedIn message as the lead is already active on the platform and it's the most direct way to engage with them given the available channels."
+        "action_reasoning": "Send a LinkedIn message as the lead is classified as HOT and has recent activity, and LinkedIn is the only available channel for communication."
       }
     },
     {
@@ -148,24 +148,24 @@
       "classification": {
         "category": "HOT",
         "confidence": "high",
-        "reason": "High priority signal, recent activity, and specific industry interest indicate a strong lead"
+        "reason": "High priority signal, recent activity, and a clear intent to request a demo indicate a strong interest in the product"
       },
       "action": {
         "action": "send_linkedin_message",
         "channel": "linkedin",
         "urgency": "immediate",
-        "reasoning": "Send a LinkedIn message to engage with the lead as the primary contact method is unavailable and the lead is classified as HOT."
+        "reasoning": "The lead has a high priority signal and is available on LinkedIn, making it the most suitable channel for immediate communication."
       },
-      "generated_message": "Hi Angela, \n\nI came across your attendance at the recent HubSpot webinar and appreciated the opportunity to see you're actively exploring innovative marketing strategies for ClearPath Urgent Care. As VP Marketing, I'm sure you understand the importance of efficient patient engagement and streamlined operations in a multi-location urgent care setting. Would love to discuss how our solution can help you scale your brand - can I schedule a quick call to explore further?",
+      "generated_message": "Angela, it's great to connect with you, especially after attending that insightful HubSpot webinar last week. As the VP Marketing at ClearPath Urgent Care, I'm sure you're looking for innovative ways to scale your multi-location urgent care brand. Let's schedule a quick call to explore how our solutions can help you achieve your marketing goals - would next Wednesday or Thursday work for you?",
       "agent_reasoning": {
         "priority_input": "high",
         "context_used": "VP Marketing at ClearPath Urgent Care | Industry: Healthcare | Location: Phoenix AZ | Headline: VP Marketing scaling multi-location urgent care brand | Recent activity: Attended a HubSpot webinar last week | Connection context: Requested a demo via website form",
         "classification_result": "HOT",
-        "classification_reason": "High priority signal, recent activity, and specific industry interest indicate a strong lead",
+        "classification_reason": "High priority signal, recent activity, and a clear intent to request a demo indicate a strong interest in the product",
         "action_chosen": "send_linkedin_message",
         "channel_chosen": "linkedin",
         "urgency": "immediate",
-        "action_reasoning": "Send a LinkedIn message to engage with the lead as the primary contact method is unavailable and the lead is classified as HOT."
+        "action_reasoning": "The lead has a high priority signal and is available on LinkedIn, making it the most suitable channel for immediate communication."
       }
     },
     {
@@ -178,26 +178,26 @@
         "linkedin": ""
       },
       "classification": {
-        "category": "WARM",
+        "category": "HOT",
         "confidence": "high",
-        "reason": "David Kim recently engaged with a competitor's content, indicating interest in the industry and potential need for similar solutions"
+        "reason": "High priority signal and recent activity of liking a competitor's case study indicate strong interest in the industry and potential need for a solution."
       },
       "action": {
         "action": "send_linkedin_message",
         "channel": "linkedin",
-        "urgency": "within_24h",
-        "reasoning": "Send a LinkedIn message to engage with David Kim's interest in the industry and potential need for similar solutions, given his recent engagement with a competitor's content."
+        "urgency": "immediate",
+        "reasoning": "The lead has shown recent activity on LinkedIn, indicating they are actively engaged in the industry, making a LinkedIn message the most effective way to reach out."
       },
-      "generated_message": "Hi David, \n\nI came across your profile as the CEO of the Kim Chiropractic Network and noticed your interest in the recent AI voice agent case study - I'd love to explore how our solutions can help streamline operations at your 6-clinic network. Our team has expertise in helping businesses like yours maximize efficiency and patient engagement. Would you be open to a quick call next week to discuss further?",
+      "generated_message": "\"Hi David, as the CEO of Kim Chiropractic Network, I saw that you recently showed interest in AI-powered solutions for the chiropractic industry - I'd love to explore how our voice agent technology could help streamline operations across your 6 clinics in Seattle. Would you be open to a quick call to discuss further? Let me know if this is something you'd like to explore and we can schedule a time that works for you.\"",
       "agent_reasoning": {
         "priority_input": "high",
         "context_used": "CEO at Kim Chiropractic Network | Industry: Chiropractic | Location: Seattle WA | Headline: CEO running a 6-clinic chiropractic network | Recent activity: Liked competitor's AI voice agent case study | Connection context: No note, LinkedIn Sales Navigator saved search",
-        "classification_result": "WARM",
-        "classification_reason": "David Kim recently engaged with a competitor's content, indicating interest in the industry and potential need for similar solutions",
+        "classification_result": "HOT",
+        "classification_reason": "High priority signal and recent activity of liking a competitor's case study indicate strong interest in the industry and potential need for a solution.",
         "action_chosen": "send_linkedin_message",
         "channel_chosen": "linkedin",
-        "urgency": "within_24h",
-        "action_reasoning": "Send a LinkedIn message to engage with David Kim's interest in the industry and potential need for similar solutions, given his recent engagement with a competitor's content."
+        "urgency": "immediate",
+        "action_reasoning": "The lead has shown recent activity on LinkedIn, indicating they are actively engaged in the industry, making a LinkedIn message the most effective way to reach out."
       }
     },
     {
@@ -212,7 +212,7 @@
       "classification": {
         "category": "WARM",
         "confidence": "high",
-        "reason": "Recent activity and warm intro from existing client indicate a strong connection and potential interest in the product"
+        "reason": "Warm intro from existing client and recent activity on a relevant topic indicate a strong connection and potential interest in the product."
       },
       "action": {
         "action": "send_linkedin_message",
@@ -220,12 +220,12 @@
         "urgency": "immediate",
         "reasoning": "Given the warm classification and lack of available contact channels, sending a LinkedIn message is the most direct and immediate way to engage with the lead."
       },
-      "generated_message": "Hi Laura, \n\nI heard from [existing client's name] that you're doing a fantastic job managing the day-to-day operations at Bianchi Orthodontics in Newark, NJ. I came across your question about missed call recovery tools and wanted to see if we could schedule a quick call to explore some options that might help your practice stay connected with patients. Would you be available for a 15-minute call next week to discuss further?",
+      "generated_message": "Hi Laura, \n\nI hope you're doing well at Bianchi Orthodontics. I wanted to follow up on your recent question about missed call recovery tools - we've helped several dental practices in the area streamline their patient communication and I'd love to explore if we can do the same for you. Would you be open to a quick 15-minute call to discuss how our solution can support your team?",
       "agent_reasoning": {
         "priority_input": "medium",
         "context_used": "Office Manager at Bianchi Orthodontics | Industry: Dental | Location: Newark NJ | Headline: Office manager, small ortho practice, solo admin | Recent activity: Commented asking about missed call recovery tools | Connection context: Warm intro from existing client",
         "classification_result": "WARM",
-        "classification_reason": "Recent activity and warm intro from existing client indicate a strong connection and potential interest in the product",
+        "classification_reason": "Warm intro from existing client and recent activity on a relevant topic indicate a strong connection and potential interest in the product.",
         "action_chosen": "send_linkedin_message",
         "channel_chosen": "linkedin",
         "urgency": "immediate",
@@ -244,24 +244,24 @@
       "classification": {
         "category": "WARM",
         "confidence": "high",
-        "reason": "The lead has a high priority signal and has shown interest in the industry by sharing a post about patient scheduling pain points."
+        "reason": "Recent activity and priority signal indicate a level of engagement and interest in the industry"
       },
       "action": {
         "action": "send_linkedin_message",
         "channel": "linkedin",
         "urgency": "within_24h",
-        "reasoning": "Send a LinkedIn message to engage with the lead and maintain momentum, given their high priority signal and interest in the industry."
+        "reasoning": "Send a LinkedIn message as the lead is classified as WARM and has recent activity, allowing for timely engagement and interest in the industry to be leveraged."
       },
-      "generated_message": "Samuel, as a fellow healthcare professional and practice owner at Okafor Eye Care in Houston, I noticed our paths crossed on LinkedIn recently. Your recent post about patient scheduling pain points resonated with me, and I'd love to explore how our technology can help streamline that process for you. Would you be open to a quick call next week to discuss some potential solutions?",
+      "generated_message": "Hi Samuel, I came across your recent post about patient scheduling pain points at Okafor Eye Care and was intrigued by your insights as a practice owner. As someone who's tech-curious, I think you might appreciate a solution that streamlines scheduling and improves patient experience. Would you be open to a quick call to explore how we can help?",
       "agent_reasoning": {
         "priority_input": "high",
         "context_used": "Practice Owner at Okafor Eye Care | Industry: Healthcare | Location: Houston TX | Headline: Optometrist and practice owner, tech-curious | Recent activity: Shared a post about patient scheduling pain points | Connection context: Cold profile visit, viewed our page twice",
         "classification_result": "WARM",
-        "classification_reason": "The lead has a high priority signal and has shown interest in the industry by sharing a post about patient scheduling pain points.",
+        "classification_reason": "Recent activity and priority signal indicate a level of engagement and interest in the industry",
         "action_chosen": "send_linkedin_message",
         "channel_chosen": "linkedin",
         "urgency": "within_24h",
-        "action_reasoning": "Send a LinkedIn message to engage with the lead and maintain momentum, given their high priority signal and interest in the industry."
+        "action_reasoning": "Send a LinkedIn message as the lead is classified as WARM and has recent activity, allowing for timely engagement and interest in the industry to be leveraged."
       }
     },
     {
@@ -276,24 +276,24 @@
       "classification": {
         "category": "HOT",
         "confidence": "high",
-        "reason": "Emily Zhang recently posted about hiring more front-desk staff due to high call volume, indicating a pressing need for services and a potential urgency to make a decision."
+        "reason": "Recent activity and priority signal indicate a high level of engagement and interest in the product or service."
       },
       "action": {
-        "action": "flag_for_review",
-        "channel": "internal",
+        "action": "send_linkedin_message",
+        "channel": "linkedin",
         "urgency": "immediate",
-        "reasoning": "The lead is classified as HOT with a high confidence level, but no contact information is available, making it necessary to flag for review to determine the next course of action."
+        "reasoning": "The lead has been classified as HOT and is available on LinkedIn, making it the most suitable channel for immediate communication."
       },
-      "generated_message": "Hi Emily, I came across your recent post about hiring more front-desk staff at Vitality Wellness Group and thought our solutions might be a great fit to help manage the increased call volume. As a Clinical Director overseeing 4 wellness centers, I'm sure you're always looking for ways to optimize operations. Would you like to schedule a quick call to discuss how our services can support your team's growth?",
+      "generated_message": "Hi Emily, \n\nI came across your post about hiring front-desk staff at Vitality Wellness Group and was impressed by the growth you're experiencing with 4 thriving centers in San Diego. I'd love to provide the pricing information you requested earlier, as our solutions could help streamline your operations and enhance the overall patient experience. Would you be available for a quick call next week to discuss further?\n\nBest, [Your Name]",
       "agent_reasoning": {
         "priority_input": "high",
         "context_used": "Clinical Director at Vitality Wellness Group | Industry: Wellness | Location: San Diego CA | Headline: Clinical director overseeing 4 wellness centers | Recent activity: Posted about hiring more front-desk staff due to call volume | Connection context: Requested pricing info via LinkedIn message",
         "classification_result": "HOT",
-        "classification_reason": "Emily Zhang recently posted about hiring more front-desk staff due to high call volume, indicating a pressing need for services and a potential urgency to make a decision.",
-        "action_chosen": "flag_for_review",
-        "channel_chosen": "internal",
+        "classification_reason": "Recent activity and priority signal indicate a high level of engagement and interest in the product or service.",
+        "action_chosen": "send_linkedin_message",
+        "channel_chosen": "linkedin",
         "urgency": "immediate",
-        "action_reasoning": "The lead is classified as HOT with a high confidence level, but no contact information is available, making it necessary to flag for review to determine the next course of action."
+        "action_reasoning": "The lead has been classified as HOT and is available on LinkedIn, making it the most suitable channel for immediate communication."
       }
     },
     {
@@ -308,24 +308,24 @@
       "classification": {
         "category": "HOT",
         "confidence": "high",
-        "reason": "High priority signal and 15 years of experience in the industry indicate a highly engaged and qualified lead."
+        "reason": "High priority signal and 15 years of experience in the dental industry indicate a highly engaged and qualified lead."
       },
       "action": {
         "action": "send_linkedin_message",
         "channel": "linkedin",
         "urgency": "immediate",
-        "reasoning": "Send a LinkedIn message to engage with the lead as they are already on the platform and have a high level of industry experience."
+        "reasoning": "Send a LinkedIn message to engage with the lead as the primary contact method is unavailable and the lead is classified as HOT."
       },
-      "generated_message": "Robert, it's great to reconnect with you after meeting at the trade show. As the owner-operator of Hayes Family Dentistry in Nashville, I'm sure you understand the importance of staying ahead of the curve in dentistry. Would you be available for a quick call to discuss the latest advancements and how they can benefit your practice?",
+      "generated_message": "Hi Robert, \n\nI came across Hayes Family Dentistry and was impressed by your 15 years of experience as a family dentist. As someone who's dedicated to providing top-notch care, I'd love to learn more about your approach to patient satisfaction and community involvement. Would you be open to a quick call to discuss how we can support your practice's growth?\n\nBest, [Your Name]",
       "agent_reasoning": {
         "priority_input": "high",
         "context_used": "Owner at Hayes Family Dentistry | Industry: Dental | Location: Nashville TN | Headline: Family dentist, owner-operator, 15 years in practice | Recent activity: No recent activity | Connection context: No note, imported from trade show list",
         "classification_result": "HOT",
-        "classification_reason": "High priority signal and 15 years of experience in the industry indicate a highly engaged and qualified lead.",
+        "classification_reason": "High priority signal and 15 years of experience in the dental industry indicate a highly engaged and qualified lead.",
         "action_chosen": "send_linkedin_message",
         "channel_chosen": "linkedin",
         "urgency": "immediate",
-        "action_reasoning": "Send a LinkedIn message to engage with the lead as they are already on the platform and have a high level of industry experience."
+        "action_reasoning": "Send a LinkedIn message to engage with the lead as the primary contact method is unavailable and the lead is classified as HOT."
       }
     },
     {
@@ -340,24 +340,24 @@
       "classification": {
         "category": "WARM",
         "confidence": "medium",
-        "reason": "Nina Patel recently engaged with AI-driven booking conversion content, indicating interest in industry trends and potential need for growth solutions."
+        "reason": "Nina Patel recently engaged with AI-driven booking conversion content, indicating interest in industry trends and potential need for growth management solutions."
       },
       "action": {
         "action": "send_linkedin_message",
         "channel": "linkedin",
         "urgency": "within_24h",
-        "reasoning": "Send a LinkedIn message to engage with Nina Patel's interest in industry trends and potential need for growth solutions, given her recent engagement with relevant content."
+        "reasoning": "Send a LinkedIn message to engage with Nina Patel's interest in industry trends and potential need for growth management solutions, given the warm classification and available contact channels."
       },
-      "generated_message": "Hi Nina, I came across your post about AI-driven booking conversion and was impressed by your interest in leveraging technology to drive growth at MedSpa Collective. As someone who's passionate about innovation, I think you'd appreciate our latest advancements in AI-powered patient acquisition strategies. Would you be open to a quick 15-minute call to explore how we can help you optimize your growth?",
+      "generated_message": "Hi Nina, it was great to connect with you after clicking through that recent ad campaign. As the Growth Manager at MedSpa Collective, I'm curious to know - are you exploring ways to leverage AI-driven solutions to drive more conversions at your medspa businesses? Would love to schedule a quick call to discuss further, are you free this week?",
       "agent_reasoning": {
         "priority_input": "medium",
         "context_used": "Growth Manager at MedSpa Collective | Industry: Medspa | Location: Los Angeles CA | Headline: Growth manager for a multi-brand medspa collective | Recent activity: Liked a post about AI-driven booking conversion | Connection context: Connected after LinkedIn ad campaign click",
         "classification_result": "WARM",
-        "classification_reason": "Nina Patel recently engaged with AI-driven booking conversion content, indicating interest in industry trends and potential need for growth solutions.",
+        "classification_reason": "Nina Patel recently engaged with AI-driven booking conversion content, indicating interest in industry trends and potential need for growth management solutions.",
         "action_chosen": "send_linkedin_message",
         "channel_chosen": "linkedin",
         "urgency": "within_24h",
-        "action_reasoning": "Send a LinkedIn message to engage with Nina Patel's interest in industry trends and potential need for growth solutions, given her recent engagement with relevant content."
+        "action_reasoning": "Send a LinkedIn message to engage with Nina Patel's interest in industry trends and potential need for growth management solutions, given the warm classification and available contact channels."
       }
     },
     {
@@ -378,9 +378,9 @@
         "action": "send_linkedin_message",
         "channel": "linkedin",
         "urgency": "immediate",
-        "reasoning": "Sending a LinkedIn message is the most suitable action given the contact's current unavailability and warm classification, allowing for a timely and relevant follow-up on their expressed interest."
+        "reasoning": "The lead has shown recent engagement and interest in the industry, making a LinkedIn message a suitable next step to continue the conversation."
       },
-      "generated_message": "Hi Tom, \n\nI came across your comment on after-hours call handling and was impressed by your insight as the Founder & CEO of Whitfield Urgent Care. As an ER physician turned entrepreneur, your unique perspective must be invaluable in navigating the complexities of urgent care operations in Charlotte, NC. Would you be open to a quick call to discuss your approach to optimizing after-hours patient care?",
+      "generated_message": "Hi Tom, \n\nAs the Founder & CEO of Whitfield Urgent Care, you're no stranger to navigating the complexities of after-hours call handling - I've seen your insights on this topic. I'd love to learn more about your approach and how you're building your urgent care chain in Charlotte. Would you be open to a quick call next week to discuss further?",
       "agent_reasoning": {
         "priority_input": "high",
         "context_used": "Founder & CEO at Whitfield Urgent Care | Industry: Healthcare | Location: Charlotte NC | Headline: Founder, ex-ER physician, building urgent care chain | Recent activity: Commented on a post about after-hours call handling | Connection context: Cold outreach, no interaction history",
@@ -389,11 +389,11 @@
         "action_chosen": "send_linkedin_message",
         "channel_chosen": "linkedin",
         "urgency": "immediate",
-        "action_reasoning": "Sending a LinkedIn message is the most suitable action given the contact's current unavailability and warm classification, allowing for a timely and relevant follow-up on their expressed interest."
+        "action_reasoning": "The lead has shown recent engagement and interest in the industry, making a LinkedIn message a suitable next step to continue the conversation."
       }
     }
   ],
-  "total_processed_in_full_run": 38,
+  "total_processed_in_full_run": 24,
   "errors": [
     {
       "record_id": "BAD-RECORD-001",
