@@ -164,6 +164,16 @@ Respond ONLY with valid JSON — no markdown:
 # Step 3 — Generate personalised message
 # ─────────────────────────────────────────
 
+def _personalize_message(message: str, record: UnifiedRecord) -> str:
+    """Replace common LLM placeholders with the patient's actual name."""
+    if not record.name or not record.name.strip():
+        return message
+    first_name = record.name.split()[0]
+    for placeholder in ("[Patient's Name]", "[patient's name]", "[Patient Name]", "[Full Name]"):
+        message = message.replace(placeholder, first_name)
+    return message
+
+
 def _generate(client: Groq, record: UnifiedRecord, classification: dict, action: dict) -> str:
     if record.source == "linkedin_lead":
         prompt = f"""Write a short, personalised outreach message for this lead.
@@ -180,20 +190,27 @@ Rules:
 - Professional but warm tone — not a cold template
 - Write ONLY the message body; no subject line, no labels"""
     else:
+        first_name = record.name.split()[0] if record.name.strip() else record.name
         prompt = f"""Write a short, empathetic outreach message for a patient.
 
+Patient name: {record.name}
 Patient context: {record.context}
 Urgency: {classification.get("category")}
 Action: {action.get("action")}
 
 Rules:
 - Exactly 3 sentences maximum
+- Address the patient by their actual name in the greeting (e.g. "Dear {first_name}," or "Hi {first_name},")
+- Do NOT use placeholders like [Patient's Name], [appointment date and time], or any bracketed text
 - Warm, caring, clear tone
 - HIPAA-safe: do NOT mention specific diagnoses or clinical details
 - Tell the patient exactly what their next step is
 - Write ONLY the message body; no labels"""
 
-    return _llm(client, prompt, max_tokens=220, temperature=0.7)
+    message = _llm(client, prompt, max_tokens=220, temperature=0.7)
+    if record.source == "fhir_patient":
+        message = _personalize_message(message, record)
+    return message
 
 
 # ─────────────────────────────────────────
